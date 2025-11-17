@@ -1,0 +1,9 @@
+# Let folks use their custom editor settings
+.vscode
+.idea
+
+# macOS
+.DS_Store
+
+# Ignore CLAUDE.local.md files anywhere in the repository
+CLAUDE.local.md
